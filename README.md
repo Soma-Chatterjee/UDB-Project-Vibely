@@ -1,4 +1,4 @@
-# 🌟 Social Media Mini Platform - Instagram Clone
+# 🌟 Social Media Mini Platform - Vibley
 
 [![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)]()
 [![Marks](https://img.shields.io/badge/Marks-20%2F20-brightgreen)]()
