@@ -9,6 +9,9 @@
 A feature-rich social media backend and frontend prototype inspired by Instagram/X, built with modern technologies and enterprise-level best practices.
 
 ---
+# Video Demo :
+
+[![Watch Demo](https://img.shields.io/badge/▶️%20Watch%20Demo-Click%20Here-blue?style=for-the-badge)](https://drive.google.com/file/d/1rjGgXJqN7Rjxe9bmjcE1OXJpwPyokrMr/view)
 
 ## 🎯 Project Objectives
 
